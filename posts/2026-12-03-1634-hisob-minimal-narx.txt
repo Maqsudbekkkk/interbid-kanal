@@ -1,0 +1,27 @@
+at: 2026-12-03T16:34:00+05:00
+type: message
+---
+💰 <b>AUKSIONDA QAYERDA TO'XTASH KERAK? MINIMAL NARXNI OLDINDAN HISOBLANG</b>
+
+Pasaytirish auksionida narx tez tushadi. Oldindan hisoblamasangiz, lotni zarariga yutib olishingiz mumkin 👇
+
+1️⃣ <b>To'liq tannarxni yig'ing.</b> Tovar, yetkazish, hujjatlar, aylanma mablag' va komissiyalar. <a href="{{link:2026-11-26-1634-hisob-yashirin-xarajatlar}}">Unutiladigan 6 ta xarajat</a>
+2️⃣ <b>Minimal foydani belgilang.</b> Bu siz rozi bo'ladigan eng kichik foyda, masalan 8%.
+3️⃣ <b>QQSni qo'shing.</b> QQS to'lovchi bo'lsangiz, 12% qo'shiladi.
+4️⃣ <b>Natijani yozib qo'ying.</b> Bu sizning "qizil chizig'ingiz": auksionda undan pastga tushmang.
+
+<b>Misol</b> (raqamlar shartli):
+📦 Tovar va barcha xarajatlar: 88 mln
+➕ Minimal foyda 8%: 7 mln → 95 mln
+➕ QQS 12%: 11,4 mln → <b>106,4 mln so'm</b>
+
+Start narx 120 mln bo'lsa, narxni 106,4 mln gacha tushirishingiz mumkin. Undan pastda foyda qolmaydi.
+
+🧮 Hisoblashni tezlashtirish uchun saytdagi bepul <a href="https://interbidacademy.uz/hisoblagich.php">narx-marja hisoblagichi</a>dan foydalaning.
+
+📌 <b>Xulosa:</b> minimal narxni auksion boshlanishidan oldin belgilang va unga qat'iy amal qiling. Raqobat qizib ketganda ham hissiyotga berilmang.
+
+#hisob
+━━━━━━━━━━━━━━
+🎁 Bepul qo'llanmalar: interbidacademy.uz
+📲 <a href="https://t.me/inter_bid">Telegram</a> | <a href="https://www.instagram.com/mahsudbek_tenderlar">Instagram</a> | <a href="https://youtube.com/@khalilovmahsudbek">YouTube</a>

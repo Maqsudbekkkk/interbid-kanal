@@ -1,0 +1,25 @@
+at: 2026-12-06T11:00:00+05:00
+type: message
+---
+🗓 <b>HAFTALIK DAYJEST | 30-noyabr – 6-dekabr</b>
+
+Bu hafta kanalda 👇
+
+🎯 <a href="{{link:2026-11-30-1145-lotlar-doimiy-buyurtmachi}}">Doimiy buyurtmachi topish: 4 qadam</a>
+💡 <a href="{{link:2026-12-01-1417-darslik-24-soat-tekshiruv}}">Taklif topshirishdan 24 soat oldin: 8 ta tekshiruv</a>
+⚖️ <a href="{{link:2026-12-02-1032-qonun-mahalliy-ishlab-chiqaruvchi}}">Mahalliy ishlab chiqaruvchilar uchun yangi imkoniyatlar</a>
+💰 <a href="{{link:2026-12-03-1634-hisob-minimal-narx}}">Auksionda qayerda to'xtash kerak?</a>
+❓ <a href="{{link:2026-12-04-1121-savoljavob-ombor-yatt-tolov}}">Savol-javob: ombor, YaTT va to'lov</a>
+📩 <a href="{{link:2026-12-05-1634-taklif-savol-yuborish}}">Tender bo'yicha savolingiz bormi?</a>
+
+📅 <b>Keyingi hafta:</b>
+Du — Ta'minotchi bilan shartnoma: 5 ta muhim band
+Se — G'olib bo'ldingizmi? Shartnomadan to'lovgacha 6 qadam
+Ju — Savol-javob: sizning savollaringiz
+
+👥 Tender bilan ishlaydigan tanishlaringizga kanalni ulashing: t.me/inter_bid
+
+#dayjest
+━━━━━━━━━━━━━━
+🎁 Bepul qo'llanmalar: interbidacademy.uz
+📲 <a href="https://t.me/inter_bid">Telegram</a> | <a href="https://www.instagram.com/mahsudbek_tenderlar">Instagram</a> | <a href="https://youtube.com/@khalilovmahsudbek">YouTube</a>
