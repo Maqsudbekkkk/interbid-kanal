@@ -8,7 +8,10 @@ Ishlatish:
 Kerakli muhit o'zgaruvchilari:
   TELEGRAM_BOT_TOKEN  bot tokeni (GitHub'da secret sifatida saqlanadi)
   CHAT_ID             kanal, standart qiymati @inter_bid
-  MAX_LATE_HOURS      shuncha soatdan ko'p kechikkan post yuborilmaydi (standart 12)
+  MAX_LATE_HOURS      shuncha soatdan ko'p kechikkan post yuborilmaydi (standart 36)
+
+Tungi vaqtda (Toshkent bo'yicha 22:00–08:00) hech narsa yuborilmaydi: GitHub jadvali
+kechikib tunda ishga tushsa, kechikkan post ertalabki birinchi ishga tushishda chiqadi.
 """
 import glob
 import json
@@ -23,7 +26,9 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 POSTS_DIR = os.path.join(ROOT, "posts")
 STATE_FILE = os.path.join(ROOT, "state", "sent.json")
 CHAT_ID = os.environ.get("CHAT_ID", "@inter_bid")
-MAX_LATE = timedelta(hours=int(os.environ.get("MAX_LATE_HOURS", "12")))
+MAX_LATE = timedelta(hours=int(os.environ.get("MAX_LATE_HOURS", "36")))
+TASHKENT = timezone(timedelta(hours=5))
+QUIET_START, QUIET_END = 22, 8  # Toshkent soati: 22:00 dan 08:00 gacha yubormaydi
 
 MAX_TEXT = 4096
 MAX_POLL_QUESTION = 300
@@ -185,7 +190,8 @@ def check():
     tz = timezone(timedelta(hours=5))
     print(f"{len(posts)} ta post topildi:")
     for p in posts:
-        status = "joylangan" if p["id"] in state else "kutilmoqda"
+        entry = state.get(p["id"])
+        status = "kutilmoqda" if entry is None else ("o'tkazildi" if entry.get("skipped") else "joylangan")
         print(f"  {p['at'].astimezone(tz):%Y-%m-%d %H:%M} (Toshkent)  {p['type']:<7}  {status:<10}  {p['id']}")
     for e in errors:
         print(f"XATO: {e}")
@@ -209,6 +215,10 @@ def run():
     state = load_state()
     now = datetime.now(timezone.utc)
     failed = bool(errors)
+    hour = now.astimezone(TASHKENT).hour
+    if hour >= QUIET_START or hour < QUIET_END:
+        print(f"Tungi vaqt (Toshkent soati {hour}:xx): hech narsa yuborilmaydi, kechikkan postlar ertalab chiqadi.")
+        return 1 if failed else 0
     for p in posts:
         if p["id"] in state or p["at"] > now:
             continue
