@@ -166,5 +166,10 @@
   "2026-12-01-1417-darslik-24-soat-tekshiruv": {
     "message_id": 178,
     "sent_at": "2026-12-01T09:18:56.814257+00:00"
+  },
+  "2026-12-02-1032-qonun-mahalliy-ishlab-chiqaruvchi": {
+    "checked_at": "2026-12-03T03:37:52.606328+00:00",
+    "reason": "22:05:52.606328 kechikdi",
+    "skipped": true
   }
 }
