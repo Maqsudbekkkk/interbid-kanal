@@ -171,5 +171,9 @@
     "checked_at": "2026-12-03T03:37:52.606328+00:00",
     "reason": "22:05:52.606328 kechikdi",
     "skipped": true
+  },
+  "2026-12-03-1634-hisob-minimal-narx": {
+    "message_id": 180,
+    "sent_at": "2026-12-03T11:36:33.461534+00:00"
   }
 }
