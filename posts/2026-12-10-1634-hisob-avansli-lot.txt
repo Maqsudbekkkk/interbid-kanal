@@ -1,0 +1,26 @@
+at: 2026-12-10T16:34:00+05:00
+type: message
+---
+💰 <b>QAYSI LOT FOYDALIROQ: QIMMATROG'IMI YOKI AVANSLISI?</b>
+
+Ikkita lot bor, tovar tannarxi ikkalasida 80 mln so'm (raqamlar shartli, QQSsiz) 👇
+
+🅰️ <b>Lot A:</b> 100 mln, avans yo'q, to'lov 90 kunda
+🅱️ <b>Lot B:</b> 98 mln, 30% avans, qolgani 30 kunda
+
+Aylanma mablag' narxi yillik 24% bo'lsa:
+
+🅰️ Yalpi foyda 20 mln. 80 mln 90 kun band turadi, bu 4,7 mln.
+Sof foyda: <b>15,3 mln</b>
+
+🅱️ Yalpi foyda 18 mln. Avans 29,4 mln, demak o'z pulingizdan 50,6 mln 30 kun band turadi, bu 1 mln.
+Sof foyda: <b>17 mln</b>
+
+✅ Narxi 2 mln past bo'lsa ham, Lot B 1,7 mln ko'proq foyda beradi va pulingiz kamroq muzlaydi.
+
+📌 <b>Xulosa:</b> lotlarni faqat narx bilan emas, to'lov sharti bilan birga solishtiring. <a href="{{link:2026-11-19-0900-hisob-pul-oqimi}}">Pul oqimi jadvali</a> | <a href="{{link:2026-12-03-1634-hisob-minimal-narx}}">Minimal narx</a>
+
+#hisob
+━━━━━━━━━━━━━━
+🎁 Bepul qo'llanmalar: interbidacademy.uz
+📲 <a href="https://t.me/inter_bid">Telegram</a> | <a href="https://www.instagram.com/mahsudbek_tenderlar">Instagram</a> | <a href="https://youtube.com/@khalilovmahsudbek">YouTube</a>

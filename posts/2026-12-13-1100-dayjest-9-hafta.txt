@@ -1,0 +1,25 @@
+at: 2026-12-13T11:00:00+05:00
+type: message
+---
+🗓 <b>HAFTALIK DAYJEST | 7–13 dekabr</b>
+
+Bu hafta kanalda 👇
+
+💼 <a href="{{link:2026-12-07-1145-lotlar-taminotchi-shartnoma}}">Ta'minotchi bilan shartnoma: 5 ta muhim band</a>
+🏆 <a href="{{link:2026-12-08-1417-darslik-goliblikdan-tolovgacha}}">Shartnomadan to'lovgacha 6 qadam</a>
+⚖️ <a href="{{link:2026-12-09-1032-qonun-farma-xarid}}">Dori va tibbiy buyumlar xaridi: kim qatnasha oladi?</a>
+💰 <a href="{{link:2026-12-10-1634-hisob-avansli-lot}}">Qaysi lot foydaliroq: qimmatrog'imi yoki avanslisi?</a>
+❓ <a href="{{link:2026-12-11-1121-savoljavob-muddat-pul-hudud}}">Savol-javob: muddat, boshlang'ich pul va hudud</a>
+🎓 <a href="{{link:2026-12-12-1634-kurs-yangi-guruh}}">Onlayn kurs: yangi guruhlarga yozilish</a>
+
+📅 <b>Keyingi hafta:</b>
+Du — Ta'minotchidan tijorat taklifini qanday so'rash kerak
+Se — 2027-yilga tayyorgarlik: yil yakuni chek-listi
+Ju — Savol-javob: sizning savollaringiz
+
+👥 Tender bilan ishlaydigan tanishlaringizga kanalni ulashing: t.me/inter_bid
+
+#dayjest
+━━━━━━━━━━━━━━
+🎁 Bepul qo'llanmalar: interbidacademy.uz
+📲 <a href="https://t.me/inter_bid">Telegram</a> | <a href="https://www.instagram.com/mahsudbek_tenderlar">Instagram</a> | <a href="https://youtube.com/@khalilovmahsudbek">YouTube</a>
