@@ -1,0 +1,23 @@
+at: 2026-12-14T11:45:00+05:00
+type: message
+---
+📝 <b>TA'MINOTCHIDAN TIJORAT TAKLIFINI QANDAY SO'RASH KERAK</b>
+
+To'g'ri so'ralgan taklif aniq narx beradi va kutilmagan xarajatlardan saqlaydi. So'rovingizda shu 6 narsa bo'lsin 👇
+
+1️⃣ <b>Tovar va parametrlar.</b> TZ'dagi tavsif so'zma-so'z.
+2️⃣ <b>Miqdor va o'lchov birligi.</b>
+3️⃣ <b>Yetkazish.</b> Manzil va muddat.
+4️⃣ <b>Narx sharti.</b> QQS bilan yoki QQSsiz, yetkazish narxga kiradimi.
+5️⃣ <b>To'lov sharti.</b> Avans kerakmi, to'lovni kechiktirish mumkinmi.
+6️⃣ <b>Hujjatlar va muddat.</b> Sertifikat, texnik pasport, kafolat muddati va taklifning amal qilish muddati.
+
+✉️ <b>Namuna:</b>
+<i>"Assalomu alaykum! Davlat xaridida qatnashish uchun quyidagi tovarga tijorat taklifi so'raymiz: [nomi va parametrlari], [miqdori]. Yetkazish manzili: [manzil], muddati: [muddat]. Iltimos, narxni QQS bilan va QQSsiz, yetkazish bilan ko'rsating, to'lov shartlari va taklifning amal qilish muddatini yozing. Sertifikat va texnik hujjatlar nusxasini ilova qiling."</i>
+
+📌 <b>Xulosa:</b> kamida 3 ta ta'minotchidan so'rang va takliflarni bitta jadvalda solishtiring. Keyin <a href="{{link:2026-11-16-0900-lotlar-taminotchi}}">5 ta savol</a> bilan tekshiring.
+
+#lotlar
+━━━━━━━━━━━━━━
+🎁 Bepul qo'llanmalar: interbidacademy.uz
+📲 <a href="https://t.me/inter_bid">Telegram</a> | <a href="https://www.instagram.com/mahsudbek_tenderlar">Instagram</a> | <a href="https://youtube.com/@khalilovmahsudbek">YouTube</a>

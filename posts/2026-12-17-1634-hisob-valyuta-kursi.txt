@@ -1,0 +1,28 @@
+at: 2026-12-17T16:34:00+05:00
+type: message
+---
+💱 <b>IMPORT TOVAR VA VALYUTA KURSI: FOYDANI QANDAY HIMOYA QILISH KERAK</b>
+
+Tovar dollarda sotib olinadi, shartnoma esa so'mda. Kurs o'zgarsa, foyda erib ketadi 👇
+
+<b>Misol</b> (raqamlar va kurs shartli, QQSsiz):
+📦 Tovar: 5 000 dollar
+🧾 Shartnoma narxi: 70 mln so'm
+💵 Kurs 12 500 bo'lsa, tannarx 62,5 mln. Foyda: <b>7,5 mln</b>
+
+Ta'minotchiga to'lov 45 kundan keyin dollarda. Shu orada kurs oshsa:
+📈 4% oshib 13 000 bo'lsa: tannarx 65 mln, foyda <b>5 mln</b> (uchdan biri yo'qoldi)
+📈 8% oshib 13 500 bo'lsa: tannarx 67,5 mln, foyda <b>2,5 mln</b>
+
+🛡 <b>Qanday himoyalanish mumkin?</b>
+1️⃣ Narx hisobiga valyuta zaxirasini qo'shing.
+2️⃣ Ta'minotchi bilan so'mda qat'iy narx kelishing.
+3️⃣ Imkon bo'lsa, valyutani yoki tovarni oldindan sotib oling.
+4️⃣ Ta'minotchiga to'lov muddatini qisqartiring.
+
+📌 <b>Xulosa:</b> import tovarli lotda narxni hisoblayotganda kurs o'zgarishini ham hisobga oling. <a href="{{link:2026-12-03-1634-hisob-minimal-narx}}">Minimal narx</a>
+
+#hisob
+━━━━━━━━━━━━━━
+🎁 Bepul qo'llanmalar: interbidacademy.uz
+📲 <a href="https://t.me/inter_bid">Telegram</a> | <a href="https://www.instagram.com/mahsudbek_tenderlar">Instagram</a> | <a href="https://youtube.com/@khalilovmahsudbek">YouTube</a>

@@ -1,0 +1,23 @@
+at: 2026-12-15T14:17:00+05:00
+type: message
+---
+🗓 <b>2027-YILGA TAYYORGARLIK: YIL YAKUNI CHEK-LISTI</b>
+
+Yangi yilda tenderlarni to'xtovsiz davom ettirish uchun dekabrda shularni tekshirib chiqing 👇
+
+☑️ <b>ERI kaliti.</b> Yanvar yoki fevralda muddati tugamaydimi?
+☑️ <b>Litsenziya, sertifikat va ruxsatnomalar.</b> Amal qilish muddatlarini yozib chiqing.
+☑️ <b>MXIK kodlari.</b> Hisob-faktura va takliflardagi kodlar bir xilmi? <a href="{{link:2026-11-18-1200-qonun-mxik-eslatma}}">Batafsil</a>
+☑️ <b>Narxlaringiz.</b> 2027-yil 1-yanvardan ro'yxatdagi tovarlarning o'rtacha bozor narxini Portal sun'iy intellekt yordamida aniqlaydi. Narxlaringizni bozor narxi bilan solishtirib chiqing.
+☑️ <b>Ta'minotchilar.</b> 2027-yil uchun narx va shartlarni yangilang.
+☑️ <b>Hujjatlar papkasi.</b> Eskirgan fayllarni yangilang. <a href="{{link:2026-11-17-0900-darslik-hujjatlar-papkasi}}">Papka tuzilmasi</a>
+☑️ <b>2026-yil tahlili.</b> Nechta taklif berdingiz, nechtasida yutdingiz va nima sababdan yutqazdingiz?
+
+💾 Saqlab qo'ying va shu hafta tekshirib chiqing.
+
+📄 Manba: <a href="https://lex.uz/uz/docs/-8462556">VM qarori №480, lex.uz</a>
+
+#darslik
+━━━━━━━━━━━━━━
+🎁 Bepul qo'llanmalar: interbidacademy.uz
+📲 <a href="https://t.me/inter_bid">Telegram</a> | <a href="https://www.instagram.com/mahsudbek_tenderlar">Instagram</a> | <a href="https://youtube.com/@khalilovmahsudbek">YouTube</a>
