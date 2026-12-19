@@ -8,6 +8,7 @@ Bu hafta kanalda 👇
 📝 <a href="{{link:2026-12-14-1145-lotlar-tijorat-taklifi}}">Ta'minotchidan tijorat taklifini qanday so'rash kerak</a>
 🗓 <a href="{{link:2026-12-15-1417-darslik-2027-chek-list}}">2027-yilga tayyorgarlik: yil yakuni chek-listi</a>
 ⚖️ <a href="{{link:2026-12-16-1032-darslik-yangiliklarni-kuzatish}}">O'zgarishlarni qayerdan kuzatish kerak?</a>
+🏛 <a href="{{link:2026-12-16-1800-davlat-xaridlari-elektron}}">Davlat xaridlari nega elektron?</a>
 💱 <a href="{{link:2026-12-17-1634-hisob-valyuta-kursi}}">Import tovar va valyuta kursi</a>
 ❓ <a href="{{link:2026-12-18-1121-savoljavob-narx-rad-kichik-lot}}">Savol-javob: narx, rad javobi va kichik lotlar</a>
 🤝 <a href="{{link:2026-12-19-1634-taklif-bepul-konsultatsiya}}">Bepul konsultatsiya</a>
