@@ -1,0 +1,28 @@
+at: 2026-12-21T11:45:00+05:00
+type: message
+---
+🛡 <b>KAFOLAT XATI: QACHON KERAK VA QANDAY YOZILADI</b>
+
+Kafolat xati bu ishtirokchi yoki ishlab chiqaruvchi o'z zimmasiga oladigan majburiyatni rasmiy tasdiqlovchi xat. Ayrim lotlarda u e'lon yoki TZ'da talab qilinadi 👇
+
+📌 <b>Qachon kerak bo'ladi?</b>
+— TZ'da tovar uchun kafolat muddati talab qilinganda
+— ishlab chiqaruvchi yoki rasmiy diler tasdig'i so'ralganda
+— yetkazish muddati yoki kafolat xizmatini tasdiqlash kerak bo'lganda
+
+✍️ <b>Xatda nima bo'lishi kerak?</b>
+1️⃣ Korxona rekvizitlari va sana
+2️⃣ Buyurtmachi nomi va lot raqami
+3️⃣ Nima kafolatlanadi: muddat, bepul ta'mirlash yoki almashtirish
+4️⃣ Kafolat shartlari va muddatlari
+5️⃣ Rahbar imzosi (e'londa talab qilingan bo'lsa, muhr ham)
+
+✉️ <b>Namuna:</b>
+<i>"«...» MChJ [lot raqami] bo'yicha yetkazib beriladigan [tovar nomi] uchun yetkazib berilgan kundan boshlab [12] oy kafolat beradi. Kafolat muddatida aniqlangan nuqsonlar [10] ish kuni ichida bepul bartaraf etiladi yoki tovar almashtiriladi."</i>
+
+📌 <b>Xulosa:</b> xatdagi muddat va shartlar TZ talabidan kam bo'lmasin. Faqat bajara oladigan majburiyatni yozing. Shablonni <a href="{{link:2026-11-17-0900-darslik-hujjatlar-papkasi}}">hujjatlar papkasi</a>da saqlang.
+
+#darslik
+━━━━━━━━━━━━━━
+🎁 Bepul qo'llanmalar: interbidacademy.uz
+📲 <a href="https://t.me/inter_bid">Telegram</a> | <a href="https://www.instagram.com/mahsudbek_tenderlar">Instagram</a> | <a href="https://youtube.com/@khalilovmahsudbek">YouTube</a>
