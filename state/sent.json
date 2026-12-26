@@ -271,5 +271,9 @@
   "2026-12-25-1121-savoljavob-sertifikat-zakalat-vaqt": {
     "message_id": 209,
     "sent_at": "2026-12-25T06:23:00.653064+00:00"
+  },
+  "2026-12-26-1634-taklif-korporativ-kurs": {
+    "message_id": 210,
+    "sent_at": "2026-12-26T11:36:11.054503+00:00"
   }
 }
